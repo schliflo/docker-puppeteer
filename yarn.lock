@@ -2,10 +2,10 @@
 # yarn lockfile v1
 
 
-"@puppeteer/browsers@3.3.2":
-  version "3.3.2"
-  resolved "https://registry.yarnpkg.com/@puppeteer/browsers/-/browsers-3.3.2.tgz#cf84735d662deca82c2921f3ee4339cf7c7e5802"
-  integrity sha512-1rWoNCQQycUgZX0Wtn3yQBO58zxFaQa6DXMXLHZC4lNPpS5SJ1FDEzdl5iNf6d4TXERXdAl9j7aw1h8it8VqFA==
+"@puppeteer/browsers@3.3.3":
+  version "3.3.3"
+  resolved "https://registry.yarnpkg.com/@puppeteer/browsers/-/browsers-3.3.3.tgz#cc51ec41733b2722991ac97926ab6262c81c10c2"
+  integrity sha512-Spnk3z9f0kdpv2MDtrYKLBgfiOHZS8VpoSPUMRtvNSByTR6cwZqNoQkHebwKTfFiKhzYrFJs4TvEnegFjGAf2g==
   dependencies:
     modern-tar "^0.8.7"
     yargs "^18.0.0"
@@ -37,10 +37,10 @@ cliui@^9.0.1:
     strip-ansi "^7.1.0"
     wrap-ansi "^9.0.0"
 
-devtools-protocol@0.0.1734725:
-  version "0.0.1734725"
-  resolved "https://registry.yarnpkg.com/devtools-protocol/-/devtools-protocol-0.0.1734725.tgz#0b6cdfe7e5eae1772d1f9e68336ba5aeff811c21"
-  integrity sha512-MR4wa1X950I/Xah+jSm5WyquFKm/7vWX1tzTCxqDlu2Oxb7sGHkZ3kMk/xKpCbJt1iwSvKTxwV6PSnJNw73Xqg==
+devtools-protocol@0.0.1756183:
+  version "0.0.1756183"
+  resolved "https://registry.yarnpkg.com/devtools-protocol/-/devtools-protocol-0.0.1756183.tgz#4074ded20d85124cf3c90f154360d9399e1a5991"
+  integrity sha512-ZRO5szxXXxeeNmZUfcbfsOan1hXrnluXbFxyYUDUeXrEGn1uUEgMueLfqzOPgWHHiMj0/j67OufnzNY366ccpQ==
 
 emoji-regex@^10.3.0:
   version "10.6.0"
@@ -77,28 +77,28 @@ modern-tar@^0.8.7:
   resolved "https://registry.yarnpkg.com/modern-tar/-/modern-tar-0.8.7.tgz#17851bd0bd3999c1a41ac1625e98ac8faef5ff6e"
   integrity sha512-q17gyzLiCw2wf/Rcl5c3EA5ynB2hOHb5+qMpbaILOQBaTiBx9bumfXC5sMk0wQrVoLtlBhW77dJTnLArlczsGg==
 
-puppeteer-core@26.1.0:
-  version "26.1.0"
-  resolved "https://registry.yarnpkg.com/puppeteer-core/-/puppeteer-core-26.1.0.tgz#deead4671cb1d773d377192d9312e411e53a7ecb"
-  integrity sha512-zDIIi8ja5hGSg4uujrrUELLe2neNDSwRIdmzRCjVMGyUJyf72cpMxYvVZUW8PG1mjQSaflcBM++4aZe4ZRIOrA==
+puppeteer-core@26.3.0:
+  version "26.3.0"
+  resolved "https://registry.yarnpkg.com/puppeteer-core/-/puppeteer-core-26.3.0.tgz#bd07187dc1e1cfb7faf158247fc3c4e09ae5c880"
+  integrity sha512-FUwJEAhsIpKZQ6OMI6TkoxLUqbBaxIb7wHgiZ4hmL5efv6IQY56NiIf7m3YWRvdoVn0KeTWXEGJQEnEreSo/ig==
   dependencies:
-    "@puppeteer/browsers" "3.3.2"
+    "@puppeteer/browsers" "3.3.3"
     chromium-bidi "157.0.8090-0"
-    devtools-protocol "0.0.1734725"
+    devtools-protocol "0.0.1756183"
     typed-query-selector "^2.12.4"
     webdriver-bidi-protocol "1.0.2"
     ws "^8.23.1"
 
 puppeteer@*:
-  version "26.1.0"
-  resolved "https://registry.yarnpkg.com/puppeteer/-/puppeteer-26.1.0.tgz#baceff958d29267505a4c8a715e67752f6e20224"
-  integrity sha512-Jrw9dAKNSF59GE8uLPeb1ep6YVnXQSGVtoLcETh4EzZgr/s0fwA1PAUov3rwlQqmN1fGOticlpU8lNJCJxeP+A==
+  version "26.3.0"
+  resolved "https://registry.yarnpkg.com/puppeteer/-/puppeteer-26.3.0.tgz#ab1a5a7c83b7ded685286aa7d5d0e2efb9831b8f"
+  integrity sha512-iWNC3uTws+gbfsUpPvS2CYWCamdHxCDvGZwZPMLpHzF7a4EgfiY9wYJPmvCQ/pVv3tUw9lTuiHHWSd3vQvMVMw==
   dependencies:
-    "@puppeteer/browsers" "3.3.2"
+    "@puppeteer/browsers" "3.3.3"
     chromium-bidi "157.0.8090-0"
-    devtools-protocol "0.0.1734725"
+    devtools-protocol "0.0.1756183"
     lilconfig "^3.1.5"
-    puppeteer-core "26.1.0"
+    puppeteer-core "26.3.0"
     typed-query-selector "^2.12.4"
 
 string-width@^7.0.0, string-width@^7.2.0:
